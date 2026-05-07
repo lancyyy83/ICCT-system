@@ -443,18 +443,6 @@
             border: 1px solid rgba(255, 255, 255, 0.12);
         }
 
-        .support {
-            margin-top: 18px;
-            padding-top: 18px;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
-            color: var(--muted);
-            line-height: 1.6;
-            font-size: 0.94rem;
-        }
-
-        .support strong {
-            color: var(--text);
-        }
 
         .footer-note {
             margin-top: 16px;
@@ -735,11 +723,6 @@
                             </div>
                         </form>
                     </section>
-                </div>
-
-                <div class="support">
-                    <strong>Need access?</strong> Contact the ICT office or the ICCT registrar to activate your faculty
-                    profile and connect it to the official system.
                 </div>
 
                 <div class="footer-note">ICCT Colleges Faculty Portal Concept</div>

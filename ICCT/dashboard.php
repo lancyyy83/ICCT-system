@@ -1,5 +1,5 @@
 <?php
-$facultyName = "Prof. Andrea Villanueva";
+$facultyName = "Prof. Jenesis Lance Aquino";
 $department = "School of Information Technology";
 $today = date("l, F j, Y");
 
